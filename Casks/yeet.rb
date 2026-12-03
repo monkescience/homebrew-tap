@@ -6,25 +6,25 @@ cask "yeet" do
     end
   end
 
-  version "0.18.4"
+  version "0.18.5"
 
   on_macos do
     on_arm do
-      sha256 "448d1214b5a49c4e3e63d10ad37f846ed4396da361e9f11749a0ed774e0d9460"
+      sha256 "53953616f16091a169c85c604a7cddb1dda463537c3c6729718d54afd5c6ae01"
       url "https://github.com/monkescience/yeet/releases/download/v#{version}/yeet_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0657cfb74e1155a0de5532df36fbe58fa5caa1fed976021af3bf9d2e44dcd8da"
+      sha256 "15bb484db712955c38383682c9c1124ed147e8a80b25dc1d398bf4d4daad4039"
       url "https://github.com/monkescience/yeet/releases/download/v#{version}/yeet_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "622926c93ad968ab9ec0f2431a0445dbef60073f861e4609c0a3ddb60ee6deba"
+      sha256 "6c23bd0b36daf476767788fdc3024e60bcc0136c0ecf930a727c97bfc1d0a97b"
       url "https://github.com/monkescience/yeet/releases/download/v#{version}/yeet_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "73d1bd80ae067b22e8460c65a20d53a3738f8482397e508463ab76e55e2f9911"
+      sha256 "9473b67df687ac62fd6cd95e3f0a9ab15639ec07135b748587eb746606894486"
       url "https://github.com/monkescience/yeet/releases/download/v#{version}/yeet_linux_amd64.tar.gz"
     end
   end
